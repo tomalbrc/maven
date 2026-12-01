@@ -1,0 +1,271 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.tomalbrc",
+    "module": "filament",
+    "version": "1.8.13+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "filament-1.8.13+26.3-thin.jar",
+          "url": "filament-1.8.13+26.3-thin.jar",
+          "size": 3443435,
+          "sha512": "c9d12b340e91a1b531dcd24e63ea2081e2a6d11ba4a3d3ae60022150d23115d59e1a4f3a9b36bdc72cfb1e95c1f47ed764ccdaf3f054922a5dcee5864aa49a09",
+          "sha256": "38d486c4140639000f756da1ae61a2d3431be2e7cd9c2b3a6f90349ec692f520",
+          "sha1": "68ce8a0b8a562b127456b45b37a5dcc741c5ace0",
+          "md5": "f8b247a67d7cd0394c256bac8936a485"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.5"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.160.5+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-core",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-blocks",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-resource-pack",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-resource-pack-extras",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-virtual-entity",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-networking",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-autohost",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "polymer-sound-patcher",
+          "version": {
+            "requires": "0.18.1+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "sgui",
+          "version": {
+            "requires": "2.2.0+26.3"
+          }
+        },
+        {
+          "group": "me.lucko",
+          "module": "fabric-permissions-api",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "de.tomalbrc",
+          "module": "blockbench-import-library",
+          "version": {
+            "requires": "2.2.2+26.3"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "placeholder-api",
+          "version": {
+            "requires": "3.1.0-beta.1+26.2"
+          }
+        },
+        {
+          "group": "eu.pb4",
+          "module": "common-protection-api",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "org.yaml",
+          "module": "snakeyaml",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty.ee10.websocket",
+          "module": "jetty-ee10-websocket-jakarta-server",
+          "version": {
+            "requires": "12.1.10"
+          }
+        },
+        {
+          "group": "com.github.victools",
+          "module": "jsonschema-generator",
+          "version": {
+            "requires": "5.0.0"
+          }
+        },
+        {
+          "group": "com.j2html",
+          "module": "j2html",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20251224"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "3.1.7"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.1.8"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "filament-1.8.13+26.3-thin.jar",
+          "url": "filament-1.8.13+26.3-thin.jar",
+          "size": 3443435,
+          "sha512": "c9d12b340e91a1b531dcd24e63ea2081e2a6d11ba4a3d3ae60022150d23115d59e1a4f3a9b36bdc72cfb1e95c1f47ed764ccdaf3f054922a5dcee5864aa49a09",
+          "sha256": "38d486c4140639000f756da1ae61a2d3431be2e7cd9c2b3a6f90349ec692f520",
+          "sha1": "68ce8a0b8a562b127456b45b37a5dcc741c5ace0",
+          "md5": "f8b247a67d7cd0394c256bac8936a485"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "filament-1.8.13+26.3-sources.jar",
+          "url": "filament-1.8.13+26.3-sources.jar",
+          "size": 1942535,
+          "sha512": "1d54f0a45ae3d4061f580e1604133641d6734f1017685eefe0a68e907ed7bbd6c2663e21a5c4a18b653bff2d7e27457dbbcab9a18b10453c516409bb55323a32",
+          "sha256": "15e7b0b758c2b189766cc6bba5ddec9f287f38b3f350daf59a0555b6884e3169",
+          "sha1": "95af8e0db761feddb01b32e8bbbcdca2287f4f9d",
+          "md5": "fe61012d320a084d187059cccb8ddef5"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "filament-1.8.13+26.3.jar",
+          "url": "filament-1.8.13+26.3.jar",
+          "size": 11930196,
+          "sha512": "9b7b58eabed2d001c3765a39e29a7776266f4fce291916a2e7f7a4558f0f45073a064cff188beaa132fb7d432905cad7700de0c608b8a6bd84cbbfeada5b3867",
+          "sha256": "06aab30df8dbc88d0818269ae3d1fa555be7af80fd15753fb3abfaa38772f399",
+          "sha1": "a828b29e6661af00c42855634faeaa68656fe277",
+          "md5": "a054811f0ede0198839c629d36d74e80"
+        }
+      ]
+    }
+  ]
+}
